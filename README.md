@@ -35,7 +35,7 @@ Designed with a focus on **memory efficiency** and **architectural clarity**, Mi
 ### Building the Project
 
 ```bash
-git clone https://github.com/yourusername/minishell.git
+git clone https://github.com/elbouzkri/minishell.git
 cd minishell
 make
 ```
